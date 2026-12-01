@@ -45,13 +45,12 @@ add_executable(Motor_Controller
     motor_pwm.c
     motor_oled.c
     gpio_buttons.c
-    motor_encoder.c
-
     motor_http.cpp
     AsyncHttpClient.cpp
-
     motor_rtc.cpp
-
+    motor_test.c
+    motor_encoder.c
+    encoder_test.c
 )
 
 # Header files
@@ -74,6 +73,7 @@ target_link_libraries(Motor_Controller
     pico_lwip_http
     pico_lwip_mbedtls
     pico_mbedtls
+    hardware_adc
     m
 )
 

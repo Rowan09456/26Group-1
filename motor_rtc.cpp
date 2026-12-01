@@ -10,7 +10,8 @@
 #include "ds3231.h"
 
 // RTC Configuration
-#define RTC_I2C i2c1
+// Shared I2C0 bus with OLED
+#define RTC_I2C i2c0
 #define RTC_BAUDRATE 100000
 #define RTC_TIMEOUT_US 10000
 
@@ -22,7 +23,9 @@ static bool rtc_ready = false;
 
 bool motor_rtc_init(void)
 {
-    // Initialize I2C1
+    rtc_ready = false;
+
+    // Initialize shared I2C0 bus
     i2c_init(RTC_I2C, RTC_BAUDRATE);
 
     gpio_set_function(
@@ -46,6 +49,10 @@ bool motor_rtc_init(void)
     printf("\n================================\n");
     printf("RTC INITIALIZATION\n");
     printf("================================\n");
+
+    printf("[RTC] Shared I2C0 bus\n");
+    printf("[RTC] SDA: GP4\n");
+    printf("[RTC] SCL: GP5\n");
 
     // Verify DS3231 communication
     uint8_t reg = 0x00;

@@ -3,14 +3,12 @@
 #define MOTOR_RTC_H
 
 #include <stdbool.h>
-#include <stdint.h>
 
-// DS3231 hardware configuration
-#define RTC_SDA_PIN 26
-#define RTC_SCL_PIN 27
+// Shared I2C0 bus with OLED
+#define RTC_SDA_PIN 4
+#define RTC_SCL_PIN 5
 #define RTC_ADDRESS 0x68
 
-// Allow C and C++ compatibility
 #ifdef __cplusplus
 extern "C" {
 #endif
