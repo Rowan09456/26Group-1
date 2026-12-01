@@ -1,0 +1,8 @@
+MOTOR RAMP TELEMETRY TEST
+Commanded values only; not physical waveform measurements.
+Host serial arrival timestamps; approximate timing.
+STARTUP: slope +0.10000 Hz/s; sampled span 98.91 s; endpoints 50.05, 59.94 Hz; PASS
+SHUTDOWN: slope -0.09999 Hz/s; sampled span 98.92 s; endpoints 59.92, 50.03 Hz; PASS
+Max RPM relationship error: 0.190 RPM
+Preliminary limits: slope +/-0.005 Hz/s, sampled span 97-102 s, endpoints +/-0.3 Hz, RPM relationship +/-1 RPM.
+Result: PASS

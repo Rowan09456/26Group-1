@@ -1,0 +1,13 @@
+GROUP 1 MOTOR CONTROLLER
+THREE-PHASE VALIDATION
+
+Samples per phase: 1000
+Phase A: 60.0000 Hz
+Phase B: 60.0000 Hz
+Phase C: 60.0010 Hz
+
+A-B: +120.37 degrees
+B-C: +119.91 degrees
+C-A: +119.72 degrees
+
+Phase sequence: ACB - REVERSE

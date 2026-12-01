@@ -1,0 +1,16 @@
+GROUP 1 - ROTARY ENCODER TEST
+Samples per channel: 2000
+Mean sample rate: 50006.25 Hz
+Maximum sample interval: 47.00 us
+Channel A: 569.229 Hz
+Channel B: 569.963 Hz
+B rising-edge delay relative to A: +89.32 degrees
+Direction: CW (expected CW)
+Duty cycle A: 50.26%
+Duty cycle B: 50.83%
+Measured simulated RPM: 1708.79
+RPM error: -0.07%
+Two-bit sample transitions: 0
+Preliminary limits: frequency +/-2%, phase +/-15 degrees, duty cycle 45-55%, expected direction, no two-bit transitions.
+Result: PASS
+Direction convention: A leads B = CW. PPR assumed 20.
