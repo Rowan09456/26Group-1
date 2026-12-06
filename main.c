@@ -28,7 +28,7 @@
 #define TEST_MODE_NONE      0
 #define TEST_MODE_WAVEFORM  1
 #define TEST_MODE_ENCODER   2
-#define ACTIVE_TEST_MODE TEST_MODE_ENCODER
+#define ACTIVE_TEST_MODE TEST_MODE_WAVEFORM
 
 // ========================================
 // SYSTEM TIME
